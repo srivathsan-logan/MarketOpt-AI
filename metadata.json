@@ -1,0 +1,6 @@
+{
+  "name": "MarketMix Analytics — Predictive Modeling & Budget Optimization",
+  "description": "End-to-end AI-driven marketing analytics workbench featuring Adstock & Hill saturation transforms, Base OLS and Hierarchical Mixed-Effects regression models, regional performance comparison, constrained budget optimization, and PDF report generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
